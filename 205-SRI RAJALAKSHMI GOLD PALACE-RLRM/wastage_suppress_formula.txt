@@ -1,0 +1,4 @@
+wastage suppress formula
+if {rptsession.b_pcs}>0 or ({rptsession.b_pcs}=0 and {rptsession.wast_perc} = 0) then false else true
+wast_perc suppress formula
+if ({rptsession.wast_perc}>0 and {rptsession.wastage}=0 ) or ({rptsession.b_pcs}=0 and {rptsession.wast_perc}>0) or {rptsession.metal}="silver"  then false else true

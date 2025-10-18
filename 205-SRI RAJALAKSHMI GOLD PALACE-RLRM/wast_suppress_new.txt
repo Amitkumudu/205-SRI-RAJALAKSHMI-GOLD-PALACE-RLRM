@@ -1,0 +1,14 @@
+wast_perc
+*********
+if {rptsession.metal}="silver" or {rptsession.rate}=0 then true 
+else if ({rptsession.wast_perc}>0 and {rptsession.wastage}=0 ) then false
+else if ({rptsession.b_pcs}=0 and {rptsession.wast_perc}>0) then false
+else true
+
+wastage
+*******
+if {rptsession.metal}="silver" or {rptsession.rate}=0 then
+true
+else if {rptsession.b_pcs}>0 or ({rptsession.b_pcs}=0 and {rptsession.wast_perc} = 0) then false 
+else
+true
